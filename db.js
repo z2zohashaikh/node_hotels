@@ -1,11 +1,11 @@
 const mongoose = require('mongoose');
+require('dotenv').config();
 
 // Define the MongoDB connection URL
-const mongoURL = process.env.MONGODB_URL_LOCAL;
-
+// const mongoURL = process.env.MONGODB_URL_LOCAL;
 const mongoURL = process.env.MONGODB_URL;
 
-mongoose.connect(mongoURL);
+mongoose.connect(mongoURL)
 
 // Get the default connection
 // Mongoose maintains a default connection object representing the MongoDB connection.
