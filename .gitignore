@@ -1,0 +1,7 @@
+#Ignore node_modules directory
+#(These ignored files and directories won't be tracked by Git or included in version control)
+#"C:\Program Files\MongoDB\Server\8.2\bin\mongod.exe"
+node_modules/
+.env
+
+#Other entries

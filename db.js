@@ -1,8 +1,9 @@
 const mongoose = require('mongoose');
 
 // Define the MongoDB connection URL
-// "C:\Program Files\MongoDB\Server\8.2\bin\mongod.exe"
-const mongoURL = 'mongodb://localhost:27017/hotel'; // Replace mydatabase with your database name
+const mongoURL = process.env.MONGODB_URL_LOCAL;
+
+const mongoURL = process.env.MONGODB_URL;
 
 mongoose.connect(mongoURL);
 
